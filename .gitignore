@@ -10,8 +10,13 @@ output/
 *.pt
 *.pkl
 *.h5
-# Keep small weights if necessary, but exclude large models
 yolov8n.pt
 yolov8n-cls.pt
 yolov8s-world.pt
 modelnet_model.h5
+
+# React / Frontend project files
+node_modules/
+dist/
+*.tsbuildinfo
+.eslintcache
