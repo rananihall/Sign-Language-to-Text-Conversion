@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.log
+uploads/
+output/
+.idea/
+.vscode/
+*.pt
+*.pkl
+*.h5
+# Keep small weights if necessary, but exclude large models
+yolov8n.pt
+yolov8n-cls.pt
+yolov8s-world.pt
+modelnet_model.h5
